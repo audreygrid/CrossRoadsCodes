@@ -1,0 +1,20 @@
+{
+  "WELCOME2026": {
+    "reward": "Coins",
+    "amount": 2500,
+    "expires": "2026-12-31",
+    "oneTime": true
+  },
+   "NEWCOMER": {
+    "reward": "2XMultiplier",
+    "amount": 5,
+    "expires": "2026-12-31",
+    "oneTime": true
+  },
+  "CONFIDENCE": {
+    "reward": "4XMultiplier",
+    "amount": 3,
+    "expires": "2026-12-31",
+    "oneTime": true
+  }
+}
